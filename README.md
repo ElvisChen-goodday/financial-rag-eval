@@ -94,6 +94,21 @@ decision; it simply does not become a shipped claim.
 These are **complementary test benches**, not one additive leaderboard. Their scales, task
 shapes, splits, and metric conventions differ; see each repository before quoting a number.
 
+### Verification and reproducibility
+
+Each benchmark repository ships an offline `verify_results.py` and a GitHub Actions
+`verify-results` workflow. Click a badge to open the latest run, or open the verifier for
+the exact checks. This framework repository is documentation-only and introduces no new
+measurements.
+
+| Repository | Offline verifier | CI status |
+|---|---|---|
+| [finrank-baselines](https://github.com/ElvisChen-goodday/finrank-baselines) | [verify_results.py](https://github.com/ElvisChen-goodday/finrank-baselines/blob/main/verify_results.py) | [![verify-results](https://github.com/ElvisChen-goodday/finrank-baselines/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ElvisChen-goodday/finrank-baselines/actions/workflows/verify.yml) |
+| [ledger-eval](https://github.com/ElvisChen-goodday/ledger-eval) | [verify_results.py](https://github.com/ElvisChen-goodday/ledger-eval/blob/main/verify_results.py) | [![verify-results](https://github.com/ElvisChen-goodday/ledger-eval/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ElvisChen-goodday/ledger-eval/actions/workflows/verify.yml) |
+| [finqa-table-qa](https://github.com/ElvisChen-goodday/finqa-table-qa) | [verify_results.py](https://github.com/ElvisChen-goodday/finqa-table-qa/blob/main/verify_results.py) | [![verify-results](https://github.com/ElvisChen-goodday/finqa-table-qa/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ElvisChen-goodday/finqa-table-qa/actions/workflows/verify.yml) |
+| [finlongdocqa-rag](https://github.com/ElvisChen-goodday/finlongdocqa-rag) | [verify_results.py](https://github.com/ElvisChen-goodday/finlongdocqa-rag/blob/main/verify_results.py) | [![verify-results](https://github.com/ElvisChen-goodday/finlongdocqa-rag/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ElvisChen-goodday/finlongdocqa-rag/actions/workflows/verify.yml) |
+| [finder-bench](https://github.com/ElvisChen-goodday/finder-bench) | [verify_results.py](https://github.com/ElvisChen-goodday/finder-bench/blob/main/verify_results.py) | [![verify-results](https://github.com/ElvisChen-goodday/finder-bench/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ElvisChen-goodday/finder-bench/actions/workflows/verify.yml) |
+
 ---
 
 ## Repository map
