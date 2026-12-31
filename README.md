@@ -85,7 +85,7 @@ decision; it simply does not become a shipped claim.
 
 | Repository | What it calibrates | Example anchor (see source README) |
 |---|---|---|
-| [finrank-baselines](https://github.com/ElvisChen-goodday/finrank-baselines) | Retrieval ceiling and structured priors | 1,185 queries / 5,230 passages; **oracle** metadata filtering +22.6pp R@10 (filing identity given; unfiltered best 40.79) vs reranking +2.47pp |
+| [finrank-baselines](https://github.com/ElvisChen-goodday/finrank-baselines) | Retrieval ceiling and structured priors | 1,185 queries / 5,230 passages; **oracle** metadata filtering **+23.03pp R@10** on the same Hybrid RRF method (37.91 → 60.94; ticker/year/doc_type assumed known; unfiltered best 40.79) vs reranking +2.47pp |
 | [ledger-eval](https://github.com/ElvisChen-goodday/ledger-eval) | Metric convention, reranker necessity, context cost | `rel==2` vs `rel>=1` shifts recall ~12pp on identical predictions; stock CE 21.15 < no CE 24.26, fine-tuned 37.10; 5 pages 71% vs full report 90% |
 | [finqa-table-qa](https://github.com/ElvisChen-goodday/finqa-table-qa) | Executable table QA and strict judging | dev 883; strict exe 61.38%, tolerant 62.74%, `cov_full` 81.1%; 28.5 candidate units/query; pruning to 24 loses 4.4% of gold numbers |
 | [finlongdocqa-rag](https://github.com/ElvisChen-goodday/finlongdocqa-rag) | Re-retrieval, two-state judge, regression accounting | 1,462 questions / 97 held-out companies; Tol 47.67→50.48; strict EM 38.17→40.29; EM* 42 fixed / 0 broken (Tol 42/1, strict 32/1); 88.4% of residual errors have gold absent from the 20-page pool |
