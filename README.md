@@ -123,6 +123,7 @@ measurements.
 | [checklists/retrieval-gate.md](checklists/retrieval-gate.md) | G0–G2 retrieval checklist and failure tree |
 | [checklists/generation-gate.md](checklists/generation-gate.md) | G3–G5 generation, judge, and release checklist |
 | [checklists/audit-red-lines.md](checklists/audit-red-lines.md) | Non-negotiable disclosure and red lines |
+| [docs/case-studies.md](docs/case-studies.md) | Retrospective application to the five source repositories (self-audit, not a leaderboard) |
 
 ---
 
