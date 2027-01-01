@@ -185,7 +185,7 @@ Guardrails:
 
 Evidence anchors:
 
-- FinLongDocQA: two-state judge EM* 42 fixed / 0 broken; Tol 42/1; strict EM 32/1.
+- FinLongDocQA (1,162-question held-out test): two-state judge EM* 30 fixed / 0 broken; Tol 30/1; strict EM 23/0.
 - FinDER: faithfulness 0.901; answer_correctness 0.464; `context_precision` valid n=604/679;
   batched faithfulness ~0.103 looser than stock RAGAS; answer_correctness implementation
   difference ±0.04; narrative answer median 148 words vs ≤90-word contract.
@@ -205,7 +205,7 @@ Metrics/artifacts:
 Examples:
 
 - FinQA scale/control follow-ups: point estimates higher but p=0.48 / 0.445 → not promoted.
-- FinLongDocQA: 42 fixed / 0 broken is EM*-specific; Tol 42/1; strict EM 32/1; “0 broken”
+- FinLongDocQA: 30 fixed / 0 broken is EM*-specific on the 1,162 held-out test; Tol 30/1; strict EM 23/0; “0 broken”
   is observed, not a guarantee.
 - Five source repositories ship offline verifiers and CI workflows.
 
@@ -257,7 +257,7 @@ gold definition, denominator, pool size, K, and whether the row is oracle or dep
 Four suites:
 
 1. **Core held-out**: headline evaluation; never used for tuning. Examples: FinQA dev 883,
-   LEDGER 2,000/10,000, FinRank 1,185/5,230, FinLongDocQA 1,462/97 held-out companies,
+   LEDGER 2,000/10,000, FinRank 1,185/5,230, FinLongDocQA 1,162 test + 300 design / 97 held-out companies,
    FinDER 679 (574 narrative + 105 numeric).
 2. **Slice suite**: numeric/narrative, table/text, multi-page, multi-value, multi-gold,
    route hit/miss, entity miss, document length, single/multi-hop.

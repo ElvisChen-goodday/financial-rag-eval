@@ -76,7 +76,7 @@
 | Primary: `<...>` | `<...>` | `<...>` | `<...>` | `<...>` | `<...>` | `<...>` |
 | Guardrail: `<...>` | `<...>` | `<...>` | `<...>` | `<...>` | `<...>` | `<...>` |
 
-- **Metric-specific fixed/broken note:** `<e.g. EM* 42/0; Tol 42/1; strict EM 32/1>`
+- **Metric-specific fixed/broken note:** `<e.g. EM* 30/0; Tol 30/1; strict EM 23/0>`
 - **Slice regressions:** `<...>`
 - **Decision:** `<ship / reject / follow-up>` — reason: `<...>`
 

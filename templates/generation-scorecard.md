@@ -62,8 +62,8 @@ Do not use an LLM judge for exact numeric correctness. Use deterministic scorers
 | Primary: `<...>` | `<...>` | `<...>` | `<...>` | `<...>` | `<...>` | `<...>` |
 | Guardrail: `<...>` | `<...>` | `<...>` | `<...>` | `<...>` | `<...>` | `<...>` |
 
-Record metric-specific fixed/broken; e.g. a judge may be EM* 42/0 while Tol is 42/1
-and strict EM is 32/1.
+Record metric-specific fixed/broken; e.g. a judge may be EM* 30/0 while Tol is 30/1
+and strict EM is 23/0.
 
 ## 5. Cost and format
 
